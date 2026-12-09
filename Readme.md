@@ -50,14 +50,14 @@ Para migrar dados de uma cópia local antiga do banco, que não está mais no Gi
 
 ### Em produção
 
-- **Fora do ar.** O serviço no Render ainda não foi criado (#26). Em 15/11/2026, `proffy.onrender.com` respondia 200, mas servia o projeto de outra pessoa (`theme-color` `#2E6D6E`). Em 07/12/2026, `proffy-estudo.onrender.com` responde 404. O `render.yaml` agora usa o nome `proffy-estudo`. Para ver o projeto, rode localmente (seção "Como rodar").
+- **Fora do ar.** O serviço no Render ainda não foi criado (#26). Em 15/11/2026, `proffy.onrender.com` respondia 200, mas servia o projeto de outra pessoa (`theme-color` `#2E6D6E`). Em 09/12/2026, `proffy-estudo.onrender.com` responde 404. O `render.yaml` agora usa o nome `proffy-estudo`. Para ver o projeto, rode localmente (seção "Como rodar").
 - GitHub Pages não serve aqui: o projeto tem servidor Express e banco SQLite, e o Pages só publica arquivos estáticos.
 - No Render Free, o SQLite fica em `/tmp/proffy.sqlite`: professores e conexões **somem a cada reinício ou deploy** (o banco sobe vazio).
 - Passo a passo: [docs/DEPLOY.md](docs/DEPLOY.md).
 
 ## Estado e próximos passos (ciclo de 18/11/2026, na `master` em 19/11/2026)
 
-Projeto de estudo (N1): 9 de 10 critérios aplicáveis atendidos. **Finalizado**: sim; o que falta (critério 9, #28) depende do responsável. O critério 10 passou a Atende em 18/11/2026: o ruleset da `master` exige o check `raiz`. O ciclo de 18/11 entrou na `master` em 19/11/2026 pelo PR #53 (commit `9d63f26`, CI verde no run 44525558745). Os alertas do Dependabot estão ligados, com 0 abertos em 07/12/2026.
+Projeto de estudo (N1): 9 de 10 critérios aplicáveis atendidos. **Finalizado**: sim; o que falta (critério 9, #28) depende do responsável. O critério 10 passou a Atende em 18/11/2026: o ruleset da `master` exige o check `raiz`. O ciclo de 18/11 entrou na `master` em 19/11/2026 pelo PR #53 (commit `9d63f26`, CI verde no run 44525558745). Os alertas do Dependabot estão ligados, com 0 abertos em 09/12/2026.
 
 **O que foi feito**
 - Estado de estudo registrado e comando de testes corrigido (#14).
@@ -69,7 +69,7 @@ Projeto de estudo (N1): 9 de 10 critérios aplicáveis atendidos. **Finalizado**
 - Ciclo de 15/11: teste de tela com Playwright e axe no CI; contraste do botão Estudar no celular; filtro por preço máximo; deploy preparado com nome de serviço próprio (#40). O app não tem tema escuro próprio; o teste roda só no modo claro.
 - Ciclo de 18/11: largura fixa de `h1`, `span` e `a` retirada (#34); fontes do próprio servidor, sem o Google Fonts (#42); Express 5, `better-sqlite3` 13 e `express-rate-limit` 8 (#41). Na `master` pelo PR #53, em 19/11/2026.
 
-**O que queremos fazer** (as #34 e #41 estão na `master` desde 19/11/2026 e esperam o responsável fechar; a #42 já está fechada)
+**O que queremos fazer** (as #34, #41 e #42 estão na `master` desde 19/11/2026 e foram fechadas; a #34 e a #41 em 07/12/2026)
 - #26 Criar o serviço no Render com o nome `proffy-estudo` (responsável).
 - #27 Fechar a issue: o ruleset já exige o check `raiz` (responsável; exigir também o `e2e` é opcional).
 - #28 Decidir o histórico com o banco de telefones (responsável).
